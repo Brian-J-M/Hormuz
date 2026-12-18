@@ -7196,3 +7196,23 @@ Notes:
 - **Fertilizer**: ~20 fertilizer vessels (~587,000 MT urea + DAP) remain stranded near the strait. June MoU humanitarian corridor not operationally activated.
 - **Brent crude**: ~$99–125/bbl range (carry-forward; Goldman Sachs >$100 forecast holds). Kpler's 82% throughput recovery, if sustained, may ease upward price pressure in Q4.
 - **Sources**: No new sources accessible this run (DNS failures). Carry-forward from Oct 27–Dec 16: [Windward — Oct 21 vessel crossing data](https://insights.windward.ai/) · [Wikipedia — 2026 Strait of Hormuz crisis (Kpler/Oct 18 data)](https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis) · [Tanker tracker — October LNG counts](https://tankermap.com/analytics/straits/hormuz) · [Bloomberg Sep 18 — More LNG getting through Hormuz](https://www.bloomberg.com/news/articles/2026-09-18/more-lng-getting-through-hormuz-as-producers-push-for-transits)
+
+
+---
+
+## 2026-12-18
+
+| Metric | Value |
+|--------|-------|
+| Crude vessels today | ~6 (carry-forward estimate, NOT freshly observed) |
+| vs prior day | flat (0, 0%) vs Dec 17's ~6; no new data |
+| 7-day average | ~6.0 vessels/day (based on 7 logged days: Dec 17, 16, 12, 11, 9, 8, 7 = 6 each; sum=42) |
+
+Secondary:
+- LNG: ~1 vessel (carry-forward estimate; Qatar Force Majeure unchanged)
+- Fertilizer: ~0 vessels (carry-forward; ~20 vessels remain stranded)
+- Agricultural (inbound): ~0 vessels (carry-forward)
+
+Notes:
+- **WTO dashboard inaccessible**: datalab.wto.org DNS resolution failure (ENOTFOUND); domain is not in the session's allowed network domains. Every figure above is carried forward from Dec 17, not observed. Allow the domain in the environment's network settings to restore real data.
+- Day 294 of effective closure (Feb 28 – Dec 18, 2026). No new escalation or de-escalation signals accessible.
