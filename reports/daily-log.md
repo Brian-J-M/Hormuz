@@ -7276,3 +7276,23 @@ Secondary:
 Notes:
 - **WTO dashboard inaccessible**: datalab.wto.org DNS resolution failure (ENOTFOUND); domain is not in the session's allowed network domains. Every figure above is carried forward from Dec 20, not observed. Allow the domain in the environment's network settings to restore real data.
 - Day 297 of effective closure (Feb 28 – Dec 21, 2026). No new escalation or de-escalation signals accessible.
+
+
+---
+
+## 2026-12-22
+
+| Metric | Value |
+|--------|-------|
+| Crude vessels today | ~6 (carry-forward estimate, NOT freshly observed) |
+| vs prior day | flat (0, 0%) vs Dec 21's ~6; no new data |
+| 7-day average | ~6.0 vessels/day (based on 7 logged days, all carried-forward ~6) |
+
+Secondary:
+- LNG: ~1 vessel (carry-forward estimate)
+- Fertilizer: ~0 vessels (carry-forward; ~20 vessels remain stranded)
+- Agricultural (inbound): ~0 vessels (carry-forward)
+
+Notes:
+- **WTO dashboard inaccessible**: datalab.wto.org DNS resolution failure (ENOTFOUND); domain is not in the session's allowed network domains. Every figure above is carried forward from Dec 21, not observed. Allow the domain in the environment's network settings to restore real data.
+- Day 298 of effective closure (Feb 28 – Dec 22, 2026). No new escalation or de-escalation signals accessible.
